@@ -1,16 +1,18 @@
 # 👋 Selamat Datang!
-Halo! Saya Ilham Rohmatulloh, mahasiswa semester 8 jurusan S1 Ilmu Komputer yang sedang fokus mengembangkan keahlian sebagai Junior Fullstack Developer.
 
-Saya memiliki minat besar dalam membangun aplikasi web yang ringan, cepat, dan efisien. Di sisi frontend, saya menggunakan React dan Tailwind CSS, sedangkan untuk backend saya memanfaatkan Node.js, Bun, dan Hono. Untuk database, saya terbiasa dengan MySQL dan Prisma ORM.
+Halo! Saya Ilham Rohmatulloh, lulusan S1 Ilmu Komputer pada November 2026 yang memiliki fokus dan ketertarikan dalam pengembangan aplikasi sebagai **Fullstack Developer**.
 
-Saya senang mempelajari teknologi baru, terbiasa bekerja dengan Git, dan memiliki komitmen untuk terus berkembang serta berkontribusi dalam tim pengembangan.
+Saya memiliki minat besar dalam membangun aplikasi web yang ringan, cepat, dan efisien. Di sisi frontend, saya menggunakan React dan Tailwind CSS, sedangkan untuk backend saya memanfaatkan Node.js, Bun, dan Hono. Untuk pengelolaan database, saya terbiasa menggunakan MySQL dan Prisma ORM.
+
+Saya senang mempelajari teknologi baru, terbiasa bekerja dengan Git, serta memiliki komitmen untuk terus mengembangkan kemampuan dan menghasilkan solusi digital yang bermanfaat.
 
 # 👋 Welcome!
-Hello! I'm Ilham Rohmatulloh, a 8th-semester undergraduate student majoring in Computer Science, currently focusing on developing my skills as a Junior Fullstack Developer.
 
-I have a strong interest in building web applications that are lightweight, fast, and efficient. On the frontend, I work with React and Tailwind CSS, while on the backend I utilize Node.js, Bun, and Hono. For databases, I’m familiar with MySQL and Prisma ORM.
+Hello! I'm Ilham Rohmatulloh, a Computer Science graduate (Bachelor's degree) since November 2026, with a strong interest and focus on application development as a **Fullstack Developer**.
 
-I'm passionate about learning new technologies, comfortable working with Git, and committed to continuous growth and contributing to development teams.
+I have a strong interest in building lightweight, fast, and efficient web applications. On the frontend, I work with React and Tailwind CSS, while on the backend I utilize Node.js, Bun, and Hono. For database management, I'm familiar with MySQL and Prisma ORM.
+
+I'm passionate about exploring new technologies, experienced in working with Git, and committed to continuously improving my skills and building impactful digital solutions.
 
 
 ## 🌐 Socials:
